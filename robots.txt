@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /analise/
+Disallow: /roteiro/
+Disallow: /escola/
+
+Sitemap: https://evolutionsports.anvilmarketing.com.br/sitemap.xml
